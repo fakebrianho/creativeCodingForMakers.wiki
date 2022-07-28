@@ -23,7 +23,7 @@ for(let i = 0; i < 5; i++){
 In the above for loop, we create a variable i and set it at 0, as long as i is less than 5 we'll loop through and execute the code within our curly brackets. At the end of loop we'll increase 'i' by 1. 
 
 # Practice:
-Practice #1: 
+## Practice #1: 
 Copy and paste the following code into p5, before you run it try and predict what will be console logged!
 ```
 for(let i = 0; i < 5; i++){
@@ -31,7 +31,7 @@ for(let i = 0; i < 5; i++){
 }
 ```
 
-Practice #2:
+## Practice #2:
 Copy and paste the following code into p5, before you run it try and predict what will be console logged!
 
 ```
@@ -40,13 +40,13 @@ for(let i = 0; i < 6; i*=2){
 }
 ```
 
-Practice #2:
+## Practice #3:
 Copy and paste the following code into p5, before you run it try and predict what will be console logged!
 
-Practice #3: 
+## Practice #4: 
 Change the code from practice #1 to console.log() 10 times.
 
-Practice #4: 
+## Practice #5: 
 Change the code from practice #1 to console.log() 2 times but don't change the conditional, only change the iterator.
 
 # 002 - Practicality! 
