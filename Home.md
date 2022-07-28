@@ -121,7 +121,7 @@ Yay! We made a grid! Wait, didn't we just talk about reducing repetitive logic? 
 ```
 Here we have a for loop where 'i' starts at 0 and where we increment by 50 every single loop until we hit our width.. Inside our first for loop is a second for loop that does the same thing except for height. Then within our second loop we use our 'i' and 'j' values to draw our rectangles. In loop outer loop #1, i = 0 and j = 0 and inside our inner loop #1 we draw our first rectangle at (0, 0, 50). Then in our inner loop we increase 'j' by 50 and draw another rectangle at (0, 50, 50). We keep doing this until j > height and then we go the outer loop #2, set our 'i' value to 50 and start our inner loop again drawing to (50, 0, 50) etc etc. 
 
-##Example #3:
+## Example #3:
 ----
 Quick re-cap, what have we unlocked with for loops? The ability to do repetitive tasks efficiently and quickly, and the ability draw a bunch of things at once. Let's really emphasize that last bit and take things to the next level by combining for loops with arrays. By using an array as a organizational tool, not only can we populate the entire screen with shapes, we can also keep track of the positions of each shape so that we can animate them in unique and interesting ways.
 
